@@ -1,0 +1,162 @@
+{
+  "reviewedOn": "2026-12-09",
+  "notice": "Educational and historical information only, not medical advice. All treatment decisions require appropriately qualified professional consultation.",
+  "items": [
+    {
+      "id": "ay-001",
+      "category": "Plants & Ayurveda",
+      "title": "Medicinal plant names need botanical verification",
+      "summary": "Different regional names may refer to different plants. Check the accepted botanical identity and reliable government or research references before interpreting traditional use.",
+      "takeaway": "Never identify or consume an unfamiliar plant from a short video.",
+      "kind": "safety education",
+      "status": "source-backed",
+      "sources": [
+        {
+          "name": "Ministry of Ayush — e-Charak",
+          "url": "https://echarak.ayush.gov.in/knowledge_resources?val=Map_Stackholder"
+        },
+        {
+          "name": "National Medicinal Plants Board",
+          "url": "https://www.nmpb.ayush.gov.in/"
+        }
+      ],
+      "tags": [
+        "plants",
+        "identity"
+      ],
+      "quiz": {
+        "question": "What is the safest first step with a medicinal plant?",
+        "options": [
+          "Verify its botanical identity",
+          "Try a viral recipe",
+          "Assume all regional names match"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "ay-002",
+      "category": "Plants & Ayurveda",
+      "title": "Natural does not automatically mean safe",
+      "summary": "Herbal and Ayurvedic preparations can have adverse effects, interact with medicines, or contain contaminants. Clinical guidance and quality checks matter.",
+      "takeaway": "Consult an appropriately qualified medical professional before using a product for treatment, especially with other medicines, pregnancy or chronic illness.",
+      "kind": "safety education",
+      "status": "source-backed",
+      "sources": [
+        {
+          "name": "NCCIH — Ayurvedic Medicine In Depth",
+          "url": "https://www.nccih.nih.gov/health/ayurvedic-medicine-in-depth"
+        },
+        {
+          "name": "FDA — Heavy Metal Warning",
+          "url": "https://www.fda.gov/drugs/fraudulent-products/fda-warns-about-heavy-metal-poisoning-associated-certain-unapproved-ayurvedic-drug-products"
+        }
+      ],
+      "tags": [
+        "ayurveda",
+        "interactions"
+      ],
+      "quiz": {
+        "question": "Which statement is safer?",
+        "options": [
+          "Herbal products may have risks",
+          "Natural always means harmless",
+          "All products have proven benefits"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "ay-003",
+      "category": "Traditional Knowledge",
+      "title": "Traditional use and clinical effectiveness are different claims",
+      "summary": "A remedy can have a long historical tradition without sufficient high-quality clinical evidence that it treats a specific condition. WHO calls for research, safety and regulation.",
+      "takeaway": "Look for separate descriptions of traditional use, study evidence and safety.",
+      "kind": "evidence literacy",
+      "status": "source-backed",
+      "sources": [
+        {
+          "name": "WHO — Traditional Medicine",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/traditional-medicine"
+        },
+        {
+          "name": "WHO Global Strategy 2025–2034",
+          "url": "https://www.who.int/publications/i/item/9789240113176"
+        }
+      ],
+      "tags": [
+        "research",
+        "tradition"
+      ],
+      "quiz": {
+        "question": "Does a centuries-old tradition alone prove efficacy?",
+        "options": [
+          "No",
+          "Always",
+          "It proves dosage"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "ay-004",
+      "category": "Vedas & Heritage",
+      "title": "Read Rigvedic references in historical context",
+      "summary": "The Rigveda is an ancient sacred collection of hymns. Its religious and historical significance should be distinguished from modern medical research. Claims about any particular treatment must be independently evaluated.",
+      "takeaway": "Use trustworthy editions and commentaries; do not turn a verse into medical treatment advice.",
+      "kind": "cultural interpretation",
+      "status": "editorial",
+      "sources": [
+        {
+          "name": "GRETIL — Sanskrit Text Resources",
+          "url": "https://gretil.sub.uni-goettingen.de/"
+        }
+      ],
+      "tags": [
+        "rigveda",
+        "heritage"
+      ],
+      "quiz": {
+        "question": "A scriptural passage is best treated as:",
+        "options": [
+          "A text to study in context",
+          "A substitute for clinical trials",
+          "A personalized prescription"
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "id": "ay-005",
+      "category": "Plants & Ayurveda",
+      "title": "Explore medicinal plants without self-prescribing",
+      "summary": "The Indian Medicinal Plants database and IMPPAT provide botanical and research context. An indexed plant or compound is not automatically an approved treatment.",
+      "takeaway": "Check botany, evidence strength, contraindications and consult a clinician for individual decisions.",
+      "kind": "research guidance",
+      "status": "source-backed",
+      "sources": [
+        {
+          "name": "IMPPAT — Indian Medicinal Plants",
+          "url": "https://cb.imsc.res.in/imppat/"
+        },
+        {
+          "name": "Ministry of Ayush — e-Charak",
+          "url": "https://echarak.ayush.gov.in/"
+        }
+      ],
+      "tags": [
+        "botany",
+        "research"
+      ],
+      "quiz": {
+        "question": "A plant's appearance in a research database means:",
+        "options": [
+          "It is documented, not automatically proven safe",
+          "It cures every condition",
+          "Dosage is unnecessary"
+        ],
+        "answer": 0
+      }
+    }
+  ]
+}
